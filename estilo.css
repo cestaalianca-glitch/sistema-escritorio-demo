@@ -1,0 +1,40 @@
+body { margin: 0; padding: 12px; background: #f6f8fb; color: #1d273b; font: 13px/1.4 system-ui, "Segoe UI", Roboto, Arial, sans-serif; }
+.painel { background: #fff; border: 1px solid #dce1e7; border-radius: 4px; }
+.titulo { padding: 6px 10px; font-weight: 700; background: #eef2f7; border-bottom: 1px solid #dce1e7; }
+form { padding: 10px; }
+.filtros { border-collapse: separate; border-spacing: 0 4px; }
+.rotulo { font-weight: 600; font-size: 12px; white-space: nowrap; }
+td.rotulo { padding-right: 6px; vertical-align: middle; }
+.moldura { border: 1px solid #dce1e7; padding: 2px 4px; }
+.caixas td { padding: 1px 14px 1px 0; vertical-align: top; white-space: nowrap; }
+.linha { margin-top: 6px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+input[type="text"], select { font: inherit; padding: 1px 4px; border: 1px solid #c7ced8; border-radius: 2px; }
+button { font: inherit; padding: 2px 10px; border: 1px solid #c7ced8; border-radius: 3px; background: #f6f8fb; cursor: pointer; }
+.grade { border-collapse: collapse; margin: 0 10px 10px; }
+.grade th, .grade td { padding: 3px 6px; border-bottom: 1px solid #eef1f4; white-space: nowrap; }
+.grade th { background: #eef2f7; font-size: 12px; text-align: left; }
+.grade tr:nth-child(odd) td { background: #fafbfc; }
+.grade .rodape td { font-weight: 700; text-align: right; background: #eef2f7; }
+.grade .paginagrid td { background: #fff; border: 0; }
+.grade .paginagrid table td { padding: 2px 5px; }
+.cabecalho td { padding: 1px 6px 1px 0; }
+input[readonly] { background: #f6f8fb; }
+.aba { margin: 10px; border: 1px solid #dce1e7; border-radius: 4px; }
+.aba-titulo { display: inline-block; padding: 4px 12px; font-weight: 600; border-bottom: 2px solid #206bc4; }
+.aba .grade { margin: 0 6px 6px; }
+.pgto { position: relative; cursor: default; font-size: 11px; color: #206bc4; }
+.pgto-lista { display: none; position: absolute; left: 0; top: 100%; z-index: 2; background: #fff; border: 1px solid #c7ced8; box-shadow: 0 2px 6px rgba(0,0,0,.15); }
+.pgto:hover .pgto-lista { display: block; }
+.caixa-pesquisa { margin: 0 10px 10px; }
+@media print { body { background: #fff; padding: 0; } form { display: none; } .painel { border: 0; } }
+
+
+.resumo { border-collapse: separate; border-spacing: 8px; margin: 6px 0; }
+.resumo .quadro { border: 1px solid #ccc; padding: 6px 10px; vertical-align: top; min-width: 170px; }
+.vazio { padding: 10px; color: #2a6e2a; }
+
+
+.aviso { margin: 6px 0; padding: 6px 8px; border: 1px solid #c9a227; background: #fff8e1; color: #5a4500; }
+
+.acao { display: inline-block; margin: 0 2px; padding: 1px 8px; border: 1px solid #0d1b40; border-radius: 4px; background: #fff; color: #0d1b40; text-decoration: none; font-size: 12px; }
+.acao:hover { background: #0d1b40; color: #fff; }
